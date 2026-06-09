@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کتاب‌سرا | بزرگترین فروشگاه آنلاین کتاب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="png" href="images/logo_01.png" type="icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== هدر ===== -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <h1>کتاب<span>سرا</span></h1>
+                    <p>فروشگاه آنلاین کتاب</p>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" placeholder="جستجوی کتاب، نویسنده، ناشر...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">خانه</a></li>
+                    <li><a href="books.html">کتاب‌ها</a></li>
+                    <li><a href="#digital">کتاب دیجیتال</a></li>
+                    <li><a href="#traditional">کتاب سنتی</a></li>
+                    <li><a href="blog.html">وبلاگ</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <button class="cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">۳</span>
+                    </button>
+                    <button class="user-btn" id="userBtn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== بخش هیرو ===== -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <span class="hero-badge">🔥 تا ۵۰٪ تخفیف ویژه نوروز</span>
+                    <h1>دنیای <span class="highlight">کتاب‌ها</span> در<br>یک قدمی تو</h1>
+                    <p>بیش از ۱۰۰,۰۰۰ عنوان کتاب چاپی و دیجیتال با بهترین قیمت و ارسال سریع</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="books.html" class="btn btn-primary">
+                            <i class="fas fa-shopping-bag"></i> شروع خرید
+                        </a>
+                        <a href="#" class="btn btn-outline">
+                            <i class="fas fa-headset"></i> مشاوره رایگان
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">۵۰,۰۰۰+</span>
+                            <span>کتاب چاپی</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">۱۰,۰۰۰+</span>
+                            <span>کتاب دیجیتال</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">۲۰۰۰+</span>
+                            <span>نویسنده همکار</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="images/ketab-classic.jpg" alt="کتاب‌ها">
+                    <div class="hero-shape"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش دسته‌بندی‌ها ===== -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">دسته‌بندی‌ها</span>
+                <h2>بر اساس <span>ژانر</span> جستجو کنید</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>علمی و آموزشی</h3>
+                    <p>۳,۲۴۵ عنوان</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-feather-alt"></i>
+                    <h3>ادبیات و شعر</h3>
+                    <p>۵,۱۲۸ عنوان</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>عاشقانه</h3>
+                    <p>۲,۸۵۶ عنوان</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-child"></i>
+                    <h3>کودک و نوجوان</h3>
+                    <p>۴,۲۳۰ عنوان</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>توسعه فردی</h3>
+                    <p>۱,۹۴۵ عنوان</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-code"></i>
+                    <h3>برنامه‌نویسی</h3>
+                    <p>۱,۲۳۴ عنوان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== کتاب‌های پرفروش ===== -->
+    <section class="bestsellers">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">پرفروش‌ترین‌ها</span>
+                <h2>محبوب‌ترین <span>کتاب‌های</span> این ماه</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="books-filter">
+                <button class="filter-btn active" data-filter="all">همه</button>
+                <button class="filter-btn" data-filter="physical">کتاب چاپی</button>
+                <button class="filter-btn" data-filter="digital">کتاب دیجیتال</button>
+            </div>
+            
+            <div class="books-grid">
+                <div class="book-card" data-type="physical">
+                    <div class="book-img">
+                        <img src="images/son.webp" alt="کتاب">
+                        <div class="book-badge">پرفروش</div>
+                        <div class="book-type physical">
+                            <i class="fas fa-book"></i> چاپی
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>هزار خورشید تابان</h3>
+                        <p class="author">خالد حسینی</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(۴.۵)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="price">۱۸۵,۰۰۰ تومان</span>
+                            <span class="stock">موجود</span>
+                        </div>
+                        <button class="add-to-cart" data-id="1">
+                            <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                        </button>
+                    </div>
+                </div>
+                
+
+                <div class="book-card" data-type="digital">
+                    <div class="book-img">
+                        <img src="images/rich-dad-poor-dad-new-book-cover.webp" alt="کتاب">
+                        <div class="book-badge">تخفیف</div>
+                        <div class="book-type digital">
+                            <i class="fas fa-tablet-alt"></i> دیجیتال
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>پدر پولدار، پدر بی پول</h3>
+                        <p class="author">رابرت کیوساکی</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(۴.۹)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="price">۸۹,۰۰۰ تومان</span>
+                            <span class="digital-badge">PDF + EPUB</span>
+                        </div>
+                        <button class="add-to-cart" data-id="2">
+                            <i class="fas fa-download"></i> خرید و دانلود
+                        </button>
+                    </div>
+                </div>
+                
+
+                <div class="book-card" data-type="physical">
+                    <div class="book-img">
+                        <img src="images/human-follow-searching-main.jpg" alt="کتاب">
+                        <div class="book-type physical">
+                            <i class="fas fa-book"></i> چاپی
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>انسان در جستجوی معنا</h3>
+                        <p class="author">ویکتور فرانکل</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(۴.۲)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="price">۱۱۰,۰۰۰ تومان</span>
+                            <span class="stock">موجود</span>
+                        </div>
+                        <button class="add-to-cart" data-id="3">
+                            <i class="fas fa-shopping-cart"></i> افزودن به سبد
+                        </button>
+                    </div>
+                </div>
+                
+
+                <div class="book-card" data-type="digital">
+                    <div class="book-img">
+                        <img src="images/The-Power-of-Habit.webp" alt="کتاب">
+                        <div class="book-badge">جدید</div>
+                        <div class="book-type digital">
+                            <i class="fas fa-tablet-alt"></i> دیجیتال
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <h3>قدرت عادت</h3>
+                        <p class="author">چارلز داهیگ</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(۴.۷)</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="price">۷۵,۰۰۰ تومان</span>
+                            <span class="digital-badge">EPUB</span>
+                        </div>
+                        <button class="add-to-cart" data-id="4">
+                            <i class="fas fa-download"></i> خرید و دانلود
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="books.html" class="btn btn-outline">مشاهده همه کتاب‌ها <i class="fas fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش ویژه - کتاب سنتی و دیجیتال ===== -->
+    <section class="special-offer" id="digital">
+        <div class="container">
+            <div class="offer-wrapper">
+                <div class="offer-content">
+                    <span class="badge">پیشنهاد ویژه</span>
+                    <h2>کتاب‌های <span>دیجیتال</span> با ۳۰٪ تخفیف</h2>
+                    <p>کتاب‌های الکترونیک را با فرمت‌های PDF، EPUB و MOBI دانلود کنید و در هر جا با خود داشته باشید</p>
+                    
+                    <div class="offer-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-tablet-alt"></i>
+                            <span>قابل خواندن در موبایل و تبلت</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-search"></i>
+                            <span>جستجوی پیشرفته در متن</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-download"></i>
+                            <span>دانلود فوری پس از خرید</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn btn-primary">مشاهده کتاب‌های دیجیتال <i class="fas fa-arrow-left"></i></a>
+                </div>
+                
+                <div class="offer-image">
+                    <img src="images/ebook.jpg" alt="کتاب دیجیتال">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش کتاب‌های سنتی ===== -->
+    <section class="traditional-books" id="traditional">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">چاپی و سنتی</span>
+                <h2>کتاب‌های <span>چاپی</span> با کیفیت عالی</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="traditional-grid">
+                <div class="traditional-card">
+                    <div class="traditional-img">
+                        <img src="images/copy-book.jpg" alt="کتاب چاپی">
+                    </div>
+                    <div class="traditional-info">
+                        <h3>چاپ با کیفیت بالا</h3>
+                        <p>استفاده از بهترین کاغذ و صحافی حرفه‌ای</p>
+                    </div>
+                </div>
+                <div class="traditional-card">
+                    <div class="traditional-img">
+                        <img src="images/send-fast.jpg" alt="ارسال سریع">
+                    </div>
+                    <div class="traditional-info">
+                        <h3>ارسال سریع به سراسر ایران</h3>
+                        <p>تحویل ۲۴ ساعته در تهران و ۴۸ ساعته در شهرستان‌ها</p>
+                    </div>
+                </div>
+                <div class="traditional-card">
+                    <div class="traditional-img">
+                        <img src="images/packing.jpg" alt="بسته‌بندی">
+                    </div>
+                    <div class="traditional-info">
+                        <h3>بسته‌بندی ویژه</h3>
+                        <p>بسته‌بندی ضد ضربه و هدیه مناسب</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش نظرات مشتریان ===== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">نظرات مشتریان</span>
+                <h2>آنچه <span>مشتریان</span> ما می‌گویند</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right"></i>
+                    <p>بهترین فروشگاه کتاب که دیدم. هم کتاب چاپی با کیفیت عالی داره هم کتاب الکترونیک. خیلی راضیم!</p>
+                    <div class="customer">
+                        <h4>مریم احمدی</h4>
+                        <span>خرید کتاب چاپی و دیجیتال</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right"></i>
+                    <p>کتاب دیجیتال رو خریدم، بلافاصله لینک دانلود برام ارسال شد. کیفیت فایل‌ها عالی بود.</p>
+                    <div class="customer">
+                        <h4>علی کریمی</h4>
+                        <span>خرید کتاب دیجیتال</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <i class="fas fa-quote-right"></i>
+                    <p>ارسال خیلی سریع و بسته‌بندی عالی. کتاب‌ها کاملا سالم رسیدن. ممنون از تیم کتابسرا</p>
+                    <div class="customer">
+                        <h4>سارا محمدی</h4>
+                        <span>خرید کتاب چاپی</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== بخش خبرنامه ===== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-card">
+                <i class="fas fa-envelope-open-text"></i>
+                <h3>عضویت در خبرنامه</h3>
+                <p>اولین نفری باشید که از جدیدترین کتاب‌ها و تخفیف‌های ویژه با خبر می‌شوید</p>
+                
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="ایمیل خود را وارد کنید" required>
+                    <button type="submit">عضویت <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== مودال سبد خرید ===== -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-cart"></i> سبد خرید</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <div class="cart-item">
+                    <img src="images/son.webp" alt="کتاب">
+                    <div class="cart-item-info">
+                        <h4>هزار خورشید تابان</h4>
+                        <p>خالد حسینی - چاپی</p>
+                        <span class="cart-item-price">185,۰۰۰ تومان</span>
+                    </div>
+                    <div class="cart-item-actions">
+                        <button class="qty-btn minus">-</button>
+                        <span>۱</span>
+                        <button class="qty-btn plus">+</button>
+                        <button class="remove-item"><i class="fas fa-trash"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>مجموع:</span>
+                <span class="total-price">185,۰۰۰ تومان</span>
+            </div>
+            <div class="cart-buttons">
+                <button class="btn btn-primary">تکمیل خرید</button>
+                <button class="btn btn-outline close-cart">بستن</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== مودال لاگین ===== -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-modal-content">
+            <div class="login-header">
+                <h3><i class="fas fa-user"></i> ورود | ثبت‌نام</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            
+            <div class="login-tabs">
+                <button class="tab-btn active" data-tab="login">ورود</button>
+                <button class="tab-btn" data-tab="register">ثبت‌نام</button>
+            </div>
+            
+            <div class="login-tab active" id="loginTab">
+                <form id="loginForm">
+                    <input type="email" placeholder="ایمیل" required>
+                    <input type="password" placeholder="رمز عبور" required>
+                    <button type="submit">ورود <i class="fas fa-sign-in-alt"></i></button>
+                </form>
+            </div>
+            
+            <div class="login-tab" id="registerTab">
+                <form id="registerForm">
+                    <input type="text" placeholder="نام و نام خانوادگی" required>
+                    <input type="email" placeholder="ایمیل" required>
+                    <input type="password" placeholder="رمز عبور" required>
+                    <input type="password" placeholder="تکرار رمز عبور" required>
+                    <button type="submit">ثبت‌نام <i class="fas fa-user-plus"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== فوتر ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <h2>کتاب<span>سرا</span></h2>
+                    </div>
+                    <p>بزرگترین فروشگاه آنلاین کتاب در ایران با بیش از ۱۰۰,۰۰۰ عنوان کتاب چاپی و دیجیتال</p>
+                    <div class="social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>دسترسی سریع</h3>
+                    <ul>
+                        <li><a href="#">کتاب‌های چاپی</a></li>
+                        <li><a href="#">کتاب‌های دیجیتال</a></li>
+                        <li><a href="#">پرفروش‌ترین‌ها</a></li>
+                        <li><a href="#">جدیدترین‌ها</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>خدمات مشتریان</h3>
+                    <ul>
+                        <li><a href="#">سوالات متداول</a></li>
+                        <li><a href="#">رویه بازگشت کالا</a></li>
+                        <li><a href="#">قوانین و مقررات</a></li>
+                        <li><a href="#">حریم خصوصی</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>تماس با ما</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> تبریز، خیابان انقلاب</p>
+                    <p><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</p>
+                    <p><i class="fas fa-envelope"></i> info@ketabsara.com</p>
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        نماد اعتماد الکترونیکی
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 کتابسرا | تمامی حقوق محفوظ است</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
